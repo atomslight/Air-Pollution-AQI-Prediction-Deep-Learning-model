@@ -1,0 +1,15 @@
+Steps to be implemented
+
+Data Preprocessing:-
+
+Remove missing values or replace it with the mean(Replacing would be a better choice as we would get more data to work on)
+
+Learn procedures to fill missing values?
+
+Remove Outliers if any present?.
+IQR
+
+Feature Extraction or Normalization:-
+
+Use Min Max scaling to reduce their values to either 0 to 1 or -1 to +1
+

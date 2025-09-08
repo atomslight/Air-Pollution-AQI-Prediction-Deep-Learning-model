@@ -1,0 +1,27 @@
+1. Frame the problem and look at the big picture.  
+
+Its a supervised learning,
+
+you need to find out if this is a classification task or regression task
+
+It is more likely that this project will fall into multiple regression task! as we need to find out the continuous value in real time for multiple target values.
+
+Prediction to be made is 
+1. AQI (Air Quality Index)? What data to predict final outcome decide?
+
+Ans. This data is to be find out->
+
+The AQI generally provides the currently observed concentration for pollutants such as particulate matter (PM2.5 and PM10), nitrogen dioxide (NO2), sulphur dioxide (SO2), and assigns index values based on the corresponding concentration of each pollutant in the air. The highest index value among these indicates the corresponding AQI of a place.
+
+b.     How to find this data?
+Ans This can be found out by->
+
+It is calculated using hourly or daily concentrations of pollutants, measured at monitoring stations that span a particular city or region. The AQI values are updated on a regular basis (usually at least every hour or every day) and are disseminated via government websites, mobile apps and in the mass media. It helps people and policymakers to make decisions based on timely and accessible information on air quality When people or policymakers have ready access to quantitative data on air pollution, they can take responsibility for mitigating their exposure to that pollution.
+
+2. Health Risk Assesment? to be looked how to find out and what to find out?.
+
+
+2. Model to be Used
+
+CNN,RNN,LSTM,or any other deep learning techniques but be sure to use deep learning 
+techniques.
