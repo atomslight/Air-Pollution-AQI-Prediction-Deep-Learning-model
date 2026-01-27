@@ -1,31 +1,35 @@
-# Air Quality Index (AQI) Prediction and Health Risk Assessment
+# Air Quality Index (AQI) Prediction & Health Risk Assessment
 
-## Description
-This project aims to predict the Air Quality Index (AQI) and assess associated health risks. The problem is framed as a supervised learning task, specifically a multiple regression task, where the goal is to predict continuous values in real-time for multiple targets.
+## Overview
+This project focuses on analyzing air quality data to predict the Air Quality Index (AQI) and assess associated health risks. The project involves supervised learning, specifically treated as a multiple regression task to predict continuous values for multiple target variables.
 
-## Objectives
-1.  **AQI Prediction:** Predict AQI based on concentrations of pollutants such as:
-    *   Particulate Matter (PM2.5 and PM10)
-    *   Nitrogen Dioxide (NO2)
-    *   Sulphur Dioxide (SO2)
-2.  **Health Risk Assessment:** Assess the health risks associated with the predicted AQI values.
+## Goals
+1. **AQI Prediction**: Predict the AQI based on concentrations of pollutants such as PM2.5, PM10, NO2, and SO2.
+2. **Health Risk Assessment**: Analyze and assess health risks based on the predicted air quality data.
 
 ## Methodology
-
 ### Data Preprocessing
-*   **Missing Values:** Remove missing values or replace them with the mean (replacing is preferred to retain data).
-*   **Outliers:** Detect and remove outliers using the Interquartile Range (IQR) method.
-
-### Feature Extraction and Normalization
-*   **Scaling:** Use Min-Max scaling to normalize feature values to a range of 0 to 1 or -1 to +1.
+- **Missing Values**: Handling missing data, preferably by replacing with the mean.
+- **Outliers**: Identifying and removing outliers (e.g., using IQR).
+- **Normalization**: Feature extraction and normalization using Min-Max scaling.
 
 ### Modeling
-The project checklist suggests using deep learning techniques for the regression task, including but not limited to:
-*   Convolutional Neural Networks (CNN)
-*   Recurrent Neural Networks (RNN)
-*   Long Short-Term Memory (LSTM)
+The project aims to utilize Deep Learning techniques for prediction, including:
+- Convolutional Neural Networks (CNN)
+- Recurrent Neural Networks (RNN)
+- Long Short-Term Memory (LSTM)
+
+## Dataset
+The dataset is located in the `Complete dataset and other files/` directory and includes air quality reports from various cities in Chhattisgarh, India:
+- Bilaspur
+- Durg
+- Korba
+- Raigarh
+- Raipur
+
+The data includes original reports (.doc, .xls) and converted Excel files in the `Converteed/` subdirectory. A `filter.py` script is available for data cleaning.
 
 ## File Structure
-*   **`ML Checklist.txt`**: Contains the project checklist, problem framing, and suggested models.
-*   **`Steps to complete.txt`**: Outlines the steps for data preprocessing and feature extraction.
-*   **`Complete dataset and other files/`**: A directory containing the dataset (in formats like `.doc`, `.xls`, `.docx`) and other related files such as reports and synopses.
+- `ML Checklist.txt`: High-level project checklist and problem framing.
+- `Steps to complete.txt`: Detailed implementation steps.
+- `Complete dataset and other files/`: Raw and processed data files.
